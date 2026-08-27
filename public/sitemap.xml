@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://bangunjayakonstruksi.co.id/</loc>
+    <lastmod>2026-08-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    
+    <!-- Hero Image -->
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&amp;fit=crop&amp;w=1920&amp;q=80</image:loc>
+      <image:title>Bangun Jaya Konstruksi - Kontraktor Bangunan Profesional Indonesia</image:title>
+      <image:caption>Proyek konstruksi bangunan bertingkat modern dan rumah tinggal bergaransi oleh Bangun Jaya Konstruksi Jakarta</image:caption>
+    </image:image>
+
+    <!-- Services Images -->
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1579624584281-7917917055d9?auto=format&amp;fit=crop&amp;w=800&amp;q=80</image:loc>
+      <image:title>Konstruksi Gedung Komersial</image:title>
+      <image:caption>Pembangunan gedung komersial bertingkat dan perkantoran modern oleh kontraktor Bangun Jaya Konstruksi Jakarta</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1565008447742-97f6f38c985c?auto=format&amp;fit=crop&amp;w=800&amp;q=80</image:loc>
+      <image:title>Renovasi Rumah dan Interior</image:title>
+      <image:caption>Renovasi rumah tinggal modern minimalis dan penataan interior estetis berkualitas Bangun Jaya Konstruksi</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&amp;fit=crop&amp;w=800&amp;q=80</image:loc>
+      <image:title>Desain Arsitektur dan Perencanaan</image:title>
+      <image:caption>Perencanaan desain arsitektur 3D dan penyusunan RAB proyek konstruksi Bangun Jaya Konstruksi</image:caption>
+    </image:image>
+
+    <!-- Project Portfolio Images -->
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&amp;fit=crop&amp;w=1000&amp;q=80</image:loc>
+      <image:title>Gedung Perkantoran Sudirman Tower</image:title>
+      <image:caption>Pembangunan gedung perkantoran Sudirman Tower Jakarta Selatan oleh kontraktor Bangun Jaya Konstruksi</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&amp;fit=crop&amp;w=1000&amp;q=80</image:loc>
+      <image:title>Pusat Logistik Pergudangan Cikarang</image:title>
+      <image:caption>Konstruksi fasilitas gudang logistik dan pabrik modern kawasan industri Cikarang Bangun Jaya</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&amp;fit=crop&amp;w=1000&amp;q=80</image:loc>
+      <image:title>Kompleks Hunian Green Valley Residence</image:title>
+      <image:caption>Pembangunan perumahan mewah Green Valley Residence dua lantai karya Bangun Jaya Konstruksi</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1577495508048-b635879837f1?auto=format&amp;fit=crop&amp;w=1000&amp;q=80</image:loc>
+      <image:title>Pusat Bisnis Rekreasi Modern BSD</image:title>
+      <image:caption>Pembangunan pusat bisnis ruko komersial modern BSD City Tangerang oleh Bangun Jaya Konstruksi</image:caption>
+    </image:image>
+  </url>
+</urlset>
